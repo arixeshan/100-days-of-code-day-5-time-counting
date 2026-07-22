@@ -1,0 +1,74 @@
+body{
+  margin: 0;
+  background-color: rosybrown;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+    overflow: hidden;
+  
+}
+.start1{
+  margin-top: -200px;
+  background-color: aquamarine;
+  padding: 20px;
+  border-radius: 10px;
+}
+.ssc {
+  font-size: 40px;
+  text-align: center;
+}
+.grow {
+  font-size: 30px;
+  text-align: center;
+  color: rgb(0, 0, 0);
+}
+.start {
+   margin: 30px;
+  /* background-color: rgba(133, 0, 0, 0.1); */
+  width: 100%;
+  color: white;
+  height: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+.start div {
+ margin: 0 15px;
+  font-size: 2.5em;
+  font-weight: 500;
+  margin-top: -25px;
+  position: relative;
+  text-align: center;
+  width: 100px
+}
+.start div::before{
+   content: "";
+  position: absolute;
+  bottom: -30px;
+  left: 0;
+  font-size: 0.35em;
+  line-height: 35px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 500;
+  width: 100%;
+  height: 35px;
+}
+.start #day ::before {
+  content: "Days";
+}
+.start #day::before {
+  content: "Days";
+}
+.start #hours::before {
+  content: "Hours";
+}
+.start #minute::before {
+  content: "Minutes";
+}
+.start #second::before {
+  content: "Seconds";
+}
